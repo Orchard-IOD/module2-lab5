@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+main {
+  height: 95vh;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.box-1 {
+  width: 100%;
+  background-color: chocolate;
+}
+
+.box-2 {
+  flex-grow: 1;
+  background-color: darkgoldenrod;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  background-color: brown;
+  color: white;
+  height: 50px;
+}
+
+/* media query - bootstrap small >=576 */
+@media(min-width: 576px) {
+  main {
+    flex-direction: row;
+  }
+  .box-1 {
+    width: 250px;
+  }
+  .box-2 {
+    background-color: green;
+    background-image: radial-gradient(whitesmoke, green);
+  }
+}
+
+/* Media query - tailwind large >= 1024px */
+@media (min-width: 1024px) {
+  body {
+    background-color: #d5ba80;
+  }
+  main {
+    max-width: 1024px;
+    margin: 0 auto; 
+    flex-grow: 0; 
+  }
+  .box-2 {
+    flex-grow: 0;
+    width: 774px;
+  }
+  footer {
+    margin: 0 auto;
+    width: 1024px;
+  }
+}
+
+/* Media query - bootstrap x-large >= 1200px */
+@media (min-width: 1200px) {
+  body {
+    background-color: aqua;
+  }
+  main {
+    max-width: 1200px;
+  }
+  .box-2 {
+    width: 950px;
+  }
+  footer {
+    margin: 0 auto;
+    width: 1200px;
+  }
+}
+
+/* Media query - tailwind 2x-large >= 1536px */
+@media (min-width: 1536px) {
+  main {
+    max-width: 1536px;
+  }
+  body {
+    background-color: burlywood;
+  }
+  .box-2 {
+    width: 1286px;
+  }
+  footer {
+    margin: 0 auto;
+    width: 1536px;
+  }
+}
